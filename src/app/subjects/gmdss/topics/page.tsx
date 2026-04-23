@@ -73,7 +73,7 @@ export default function TopicsPage() {
           return disabled ? (
             <div key={id}>{card}</div>
           ) : (
-            <Link key={id} href={`/train/topic?section=${id}`}>
+            <Link key={id} href={`/subjects/gmdss/train/topic?section=${id}`}>
               {card}
             </Link>
           );

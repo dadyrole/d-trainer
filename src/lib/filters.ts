@@ -9,7 +9,7 @@ export interface FilterSettings {
   abbreviationsOnly: boolean;
 }
 
-const KEY = "sstks-trainer-filters";
+const KEY = "gmdss:trainer-filters";
 const DEFAULT: FilterSettings = { pool: "standard", abbreviationsOnly: false };
 
 export function loadFilters(): FilterSettings {

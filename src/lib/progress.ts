@@ -1,6 +1,6 @@
 "use client";
 
-const KEY = "sstks-trainer-progress";
+const KEY = "gmdss:trainer-progress";
 
 export interface AnswerRecord {
   attempts: number;

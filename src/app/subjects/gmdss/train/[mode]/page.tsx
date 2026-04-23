@@ -10,7 +10,7 @@ export function generateStaticParams() {
   ];
 }
 
-export default async function TrainPage({ params }: PageProps<"/train/[mode]">) {
+export default async function TrainPage({ params }: PageProps<"/subjects/gmdss/train/[mode]">) {
   const { mode } = await params;
   return (
     <Suspense fallback={<div className="mx-auto max-w-3xl px-4 py-10 text-muted-foreground">Загрузка…</div>}>

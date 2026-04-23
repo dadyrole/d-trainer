@@ -196,7 +196,7 @@ export default function TrainingRunner({ mode }: { mode: Mode }) {
                         {s}%
                       </span>
                       <span className="flex-1">
-                        <Link href={`/questions/${q.id}`} className="hover:underline">
+                        <Link href={`/subjects/gmdss/questions/${q.id}`} className="hover:underline">
                           {q.prompt}
                         </Link>
                         <span className="text-xs text-muted-foreground ml-2">[{q.section}]</span>
@@ -210,8 +210,8 @@ export default function TrainingRunner({ mode }: { mode: Mode }) {
         )}
 
         <div className="flex flex-wrap gap-2">
-          <Link href="/"><Button>На главную</Button></Link>
-          <Link href={`/train/${mode}${sectionParam ? `?section=${sectionParam}` : ""}`}>
+          <Link href="/subjects/gmdss"><Button>На главную</Button></Link>
+          <Link href={`/subjects/gmdss/train/${mode}${sectionParam ? `?section=${sectionParam}` : ""}`}>
             <Button variant="outline">Ещё раз</Button>
           </Link>
         </div>

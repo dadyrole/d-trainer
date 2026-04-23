@@ -47,7 +47,7 @@ export default function QuestionsPage() {
                     {s.trainerQuestions.map((id, i) => (
                       <span key={id}>
                         <Link
-                          href={`/questions/${id}`}
+                          href={`/subjects/gmdss/questions/${id}`}
                           className="font-mono text-muted-foreground hover:text-foreground hover:underline"
                         >
                           {id}
