@@ -127,4 +127,20 @@
   html {
     @apply font-sans;
   }
+
+  .tks-body p {
+    @apply my-3;
+  }
+  .tks-body blockquote {
+    @apply my-3 rounded border-l-2 border-amber-500/60 bg-amber-500/10 px-3 py-2 text-[0.95em];
+  }
+  .tks-body code {
+    @apply rounded bg-muted px-1 py-0.5 font-mono text-[0.9em];
+  }
+  .tks-body em {
+    @apply text-muted-foreground;
+  }
+  .tks-body strong {
+    @apply text-foreground;
+  }
 }
